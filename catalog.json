@@ -1,0 +1,1072 @@
+[
+  {
+    "id": 0,
+    "title": "Guam Forest Action Plan 2020–2030",
+    "author": "Guam Department of Agriculture",
+    "year": 2021,
+    "description": "Priorities for protecting watersheds, managing wildfire and growing community forests across Guam.",
+    "locations": [
+      "Guam"
+    ],
+    "type": "Action plan",
+    "topics": [
+      "Forestry",
+      "Urban forestry",
+      "Agroforestry",
+      "Native trees",
+      "Conservation",
+      "Invasive species",
+      "Watersheds"
+    ],
+    "image": "27.webp",
+    "pdf": "0.pdf",
+    "pages": 146,
+    "source": ""
+  },
+  {
+    "id": 6,
+    "title": "American Samoa Forest Action Plan 2020",
+    "author": "American Samoa Community College",
+    "year": 2020,
+    "description": "Forest conditions, threats and priorities for village forestry, agroforestry and habitat protection.",
+    "locations": [
+      "American Samoa"
+    ],
+    "type": "Action plan",
+    "topics": [
+      "Forestry",
+      "Urban forestry",
+      "Agroforestry",
+      "Native trees",
+      "Conservation",
+      "Invasive species",
+      "Watersheds"
+    ],
+    "image": "1.webp",
+    "pdf": "6.pdf",
+    "pages": 79,
+    "source": ""
+  },
+  {
+    "id": 8,
+    "title": "Federated States of Micronesia Forest Action Plan 2020–2030",
+    "author": "FSM Department of Resources and Development",
+    "year": 2021,
+    "description": "National and state priorities for Chuuk, Kosrae, Pohnpei and Yap, including mangroves and food security.",
+    "locations": [
+      "Federated States of Micronesia",
+      "Chuuk",
+      "Kosrae",
+      "Pohnpei",
+      "Yap"
+    ],
+    "type": "Action plan",
+    "topics": [
+      "Forestry",
+      "Urban forestry",
+      "Agroforestry",
+      "Native trees",
+      "Conservation",
+      "Invasive species",
+      "Watersheds"
+    ],
+    "image": "22.webp",
+    "pdf": "8.pdf",
+    "pages": 355,
+    "source": ""
+  },
+  {
+    "id": 105,
+    "title": "State and Private Forestry Fact Sheet - American Samoa 2026",
+    "author": "USDA Forest Service",
+    "year": 2026,
+    "description": "Current cooperative forestry programs, funding and community projects in American Samoa.",
+    "locations": [
+      "American Samoa"
+    ],
+    "type": "Fact sheet",
+    "topics": [
+      "Forestry",
+      "Urban forestry",
+      "Agroforestry",
+      "Native trees",
+      "Conservation",
+      "Invasive species"
+    ],
+    "image": "17.webp",
+    "pdf": "105.pdf",
+    "pages": 4,
+    "source": ""
+  },
+  {
+    "id": 139,
+    "title": "State and Private Forestry Fact Sheet - Northern Mariana Islands 2026",
+    "author": "USDA Forest Service",
+    "year": 2026,
+    "description": "Cooperative program funding, forest protection and community forestry in the Northern Marianas.",
+    "locations": [
+      "Northern Mariana Islands"
+    ],
+    "type": "Fact sheet",
+    "topics": [
+      "Forestry",
+      "Urban forestry",
+      "Native trees",
+      "Conservation",
+      "Invasive species",
+      "Watersheds"
+    ],
+    "image": "1.webp",
+    "pdf": "139.pdf",
+    "pages": 5,
+    "source": ""
+  },
+  {
+    "id": 142,
+    "title": "State and Private Forestry Fact Sheet - Palau 2026",
+    "author": "USDA Forest Service",
+    "year": 2026,
+    "description": "Program funding and forestry partnerships in Palau, including agroforestry and watershed projects.",
+    "locations": [
+      "Palau"
+    ],
+    "type": "Fact sheet",
+    "topics": [
+      "Forestry",
+      "Urban forestry",
+      "Agroforestry",
+      "Native trees",
+      "Conservation",
+      "Watersheds"
+    ],
+    "image": "8.webp",
+    "pdf": "142.pdf",
+    "pages": 4,
+    "source": ""
+  },
+  {
+    "id": 109,
+    "title": "Pohnpei Biodiversity Strategy and Action Plan 2018-2023",
+    "author": "State of Pohnpei",
+    "year": 2018,
+    "description": "Local conservation priorities for watersheds, native habitats and invasive species management.",
+    "locations": [
+      "Federated States of Micronesia",
+      "Pohnpei"
+    ],
+    "type": "Action plan",
+    "topics": [
+      "Forestry",
+      "Agroforestry",
+      "Native trees",
+      "Conservation",
+      "Invasive species",
+      "Watersheds"
+    ],
+    "image": "22.webp",
+    "pdf": "109.pdf",
+    "pages": 46,
+    "source": ""
+  },
+  {
+    "id": 110,
+    "title": "Yap Biodiversity Strategy and Action Plan 2018-2023",
+    "author": "State of Yap",
+    "year": 2018,
+    "description": "Biodiversity goals and actions for Yap, including the role of traditional land use in conservation.",
+    "locations": [
+      "Federated States of Micronesia",
+      "Yap"
+    ],
+    "type": "Action plan",
+    "topics": [
+      "Forestry",
+      "Agroforestry",
+      "Native trees",
+      "Conservation",
+      "Invasive species",
+      "Watersheds"
+    ],
+    "image": "25.webp",
+    "pdf": "110.pdf",
+    "pages": 38,
+    "source": ""
+  },
+  {
+    "id": 150,
+    "title": "Vanuatu National Environment Policy and Implementation Plan 2016-2030",
+    "author": "Government of Vanuatu",
+    "year": 2016,
+    "description": "National environmental priorities and implementation measures for biodiversity, forests and water resources.",
+    "locations": [
+      "Vanuatu"
+    ],
+    "type": "Policy",
+    "topics": [
+      "Forestry",
+      "Conservation",
+      "Invasive species",
+      "Watersheds"
+    ],
+    "image": "27.webp",
+    "pdf": "150.pdf",
+    "pages": 56,
+    "source": ""
+  },
+  {
+    "id": 101,
+    "title": "Forest Action Plan 2020 with Addendum",
+    "author": "American Samoa Community College",
+    "year": 2020,
+    "description": "The territorial forest plan with additional supporting material. Compare this 143-page version with the original 79-page plan.",
+    "locations": [
+      "American Samoa"
+    ],
+    "type": "Action plan",
+    "topics": [
+      "Forestry",
+      "Urban forestry",
+      "Agroforestry",
+      "Native trees",
+      "Conservation",
+      "Invasive species",
+      "Watersheds"
+    ],
+    "image": "2.webp",
+    "pdf": "https://www.stateforesters.org/wp-content/uploads/2025/04/ASM-FAP-addended-copy.pdf",
+    "pages": 143,
+    "source": "https://www.stateforesters.org/wp-content/uploads/2025/04/ASM-FAP-addended-copy.pdf"
+  },
+  {
+    "id": 7,
+    "title": "American Samoa Forest Assessment and Resource Strategy 2011–2015",
+    "author": "American Samoa Community College",
+    "year": 2010,
+    "description": "A baseline assessment of forest resources and strategies for priority landscapes.",
+    "locations": [
+      "American Samoa"
+    ],
+    "type": "Action plan",
+    "topics": [
+      "Forestry",
+      "Urban forestry",
+      "Agroforestry",
+      "Native trees",
+      "Conservation",
+      "Invasive species",
+      "Watersheds"
+    ],
+    "image": "18.webp",
+    "pdf": "7.pdf",
+    "pages": 65,
+    "source": ""
+  },
+  {
+    "id": 103,
+    "title": "Forest Inventory and Analysis 2012",
+    "author": "USDA Forest Service",
+    "year": 2019,
+    "description": "Results from the 2012 inventory of tree species, forest structure and forest health in American Samoa.",
+    "locations": [
+      "American Samoa"
+    ],
+    "type": "Report",
+    "topics": [
+      "Forestry",
+      "Native trees",
+      "Invasive species"
+    ],
+    "image": "8.webp",
+    "pdf": "https://www.fs.usda.gov/pnw/pubs/pnw_rb269.pdf",
+    "pages": 60,
+    "source": "https://www.fs.usda.gov/pnw/pubs/pnw_rb269.pdf"
+  },
+  {
+    "id": 4,
+    "title": "American Samoa National Priorities, 2010–2015",
+    "author": "American Samoa Forestry Program",
+    "year": 2015,
+    "description": "Progress toward national forest conservation, protection and public benefit goals.",
+    "locations": [
+      "American Samoa"
+    ],
+    "type": "Report",
+    "topics": [
+      "Forestry",
+      "Urban forestry",
+      "Conservation"
+    ],
+    "image": "10.webp",
+    "pdf": "4.pdf",
+    "pages": 10,
+    "source": ""
+  },
+  {
+    "id": 5,
+    "title": "State and Private Forestry Fact Sheet",
+    "author": "USDA Forest Service",
+    "year": 2024,
+    "description": "Cooperative forestry investments and program highlights in American Samoa.",
+    "locations": [
+      "American Samoa"
+    ],
+    "type": "Fact sheet",
+    "topics": [
+      "Forestry",
+      "Urban forestry",
+      "Conservation"
+    ],
+    "image": "8.webp",
+    "pdf": "5.pdf",
+    "pages": 4,
+    "source": ""
+  },
+  {
+    "id": 108,
+    "title": "FSM Forest Inventory and Analysis 2016",
+    "author": "USDA Forest Service",
+    "year": 2025,
+    "description": "The 2016 inventory covers forests, agroforests and tree diversity in Chuuk, Kosrae, Pohnpei and Yap.",
+    "locations": [
+      "Federated States of Micronesia",
+      "Chuuk",
+      "Kosrae",
+      "Pohnpei",
+      "Yap"
+    ],
+    "type": "Report",
+    "topics": [
+      "Forestry",
+      "Agroforestry",
+      "Native trees",
+      "Invasive species"
+    ],
+    "image": "21.webp",
+    "pdf": "https://www.fs.usda.gov/pnw/pubs/pnw_gtr1035.pdf",
+    "pages": 72,
+    "source": "https://www.fs.usda.gov/pnw/pubs/pnw_gtr1035.pdf"
+  },
+  {
+    "id": 9,
+    "title": "Review of the Ministry of Forestry Annual Report 2022–2023",
+    "author": "Parliament of the Republic of Fiji",
+    "year": 2025,
+    "description": "Parliamentary review of forestry activities, spending and recommendations.",
+    "locations": [
+      "Fiji"
+    ],
+    "type": "Report",
+    "topics": [
+      "Forestry",
+      "Conservation"
+    ],
+    "image": "28.webp",
+    "pdf": "9.pdf",
+    "pages": 62,
+    "source": ""
+  },
+  {
+    "id": 1,
+    "title": "Forestry on Guam",
+    "author": "Robert F. Bevacqua, Christine C. Fejeran and Ross H. Miller",
+    "year": 0,
+    "description": "An illustrated introduction to Guam’s forests, their history and the plants that shape them.",
+    "locations": [
+      "Guam"
+    ],
+    "type": "Guide",
+    "topics": [
+      "Forestry",
+      "Urban forestry",
+      "Agroforestry",
+      "Native trees",
+      "Invasive species"
+    ],
+    "image": "2.webp",
+    "pdf": "1.pdf",
+    "pages": 16,
+    "source": ""
+  },
+  {
+    "id": 114,
+    "title": "Guam Forest Inventory and Analysis 2013",
+    "author": "USDA Forest Service",
+    "year": 2020,
+    "description": "Forest area, tree species and health indicators from the 2013 survey of Guam.",
+    "locations": [
+      "Guam"
+    ],
+    "type": "Report",
+    "topics": [
+      "Forestry",
+      "Native trees",
+      "Invasive species"
+    ],
+    "image": "2.webp",
+    "pdf": "114.pdf",
+    "pages": 52,
+    "source": "https://www.fs.usda.gov/pnw/pubs/pnw_rb270.pdf"
+  },
+  {
+    "id": 115,
+    "title": "Guam Forest Resources 2002",
+    "author": "USDA Forest Service",
+    "year": 2004,
+    "description": "A baseline for comparing changes in Guam’s forests since the 2002 inventory.",
+    "locations": [
+      "Guam"
+    ],
+    "type": "Report",
+    "topics": [
+      "Forestry",
+      "Native trees"
+    ],
+    "image": "3.webp",
+    "pdf": "115.pdf",
+    "pages": 38,
+    "source": "https://www.fs.usda.gov/pnw/pubs/pnw_rb243.pdf"
+  },
+  {
+    "id": 2,
+    "title": "Guam Landscaping Guidelines",
+    "author": "NAVFAC Pacific",
+    "year": 2011,
+    "description": "Plant selection and landscape design for military installations on Guam.",
+    "locations": [
+      "Guam"
+    ],
+    "type": "Guide",
+    "topics": [
+      "Urban forestry",
+      "Native trees",
+      "Invasive species"
+    ],
+    "image": "17.webp",
+    "pdf": "2.pdf",
+    "pages": 26,
+    "source": ""
+  },
+  {
+    "id": 10,
+    "title": "Guam Forest System Plan Takes Root",
+    "author": "Guam Coastal Management Program",
+    "year": 2024,
+    "description": "An account of the Guam Forest System Plan summit and community planning process.",
+    "locations": [
+      "Guam"
+    ],
+    "type": "Newsletter",
+    "topics": [
+      "Forestry",
+      "Conservation",
+      "Watersheds"
+    ],
+    "image": "19.webp",
+    "pdf": "10.pdf",
+    "pages": 8,
+    "source": ""
+  },
+  {
+    "id": 118,
+    "title": "A Greener Hawaiʻi - Urban Forest Carbon Sequestration",
+    "author": "A Greener Hawaiʻi",
+    "year": 2018,
+    "description": "Policy options for using urban trees and green spaces to store carbon.",
+    "locations": [
+      "Hawaiʻi"
+    ],
+    "type": "Report",
+    "topics": [
+      "Urban forestry",
+      "Native trees",
+      "Conservation"
+    ],
+    "image": "17.webp",
+    "pdf": "118.pdf",
+    "pages": 37,
+    "source": "https://files.hawaii.gov/dbedt/op/carbon_farming_task_force/projects/nremurbanforestrywhitepaper.pdf"
+  },
+  {
+    "id": 119,
+    "title": "Acacia koa in Hawaiʻi - Facing the Future - 2016 Symposium Proceedings",
+    "author": "Tropical Hardwood Tree Improvement and Regeneration Center",
+    "year": 2016,
+    "description": "Research on growing, restoring and managing Acacia koa in Hawaiʻi.",
+    "locations": [
+      "Hawaiʻi"
+    ],
+    "type": "Conference proceedings",
+    "topics": [
+      "Forestry",
+      "Native trees",
+      "Conservation"
+    ],
+    "image": "18.webp",
+    "pdf": "119.pdf",
+    "pages": 64,
+    "source": "https://www.ctahr.hawaii.edu/gsp/doc/Forestry/koa%20symposium%202016/2016_TropHTIRC_Koa_Symposium_Proceedings.pdf"
+  },
+  {
+    "id": 120,
+    "title": "Common Forest Trees of Hawaiʻi - Native and Introduced",
+    "author": "Elbert L. Little Jr. and Roger G. Skolmen",
+    "year": 1989,
+    "description": "Illustrated descriptions, names and uses of native and introduced forest trees.",
+    "locations": [
+      "Hawaiʻi"
+    ],
+    "type": "Guide",
+    "topics": [
+      "Forestry",
+      "Native trees"
+    ],
+    "image": "19.webp",
+    "pdf": "https://www.fs.usda.gov/psw/publications/documents/misc/ah679.pdf",
+    "pages": 327,
+    "source": "https://www.fs.usda.gov/psw/publications/documents/misc/ah679.pdf"
+  },
+  {
+    "id": 121,
+    "title": "Forest Stewardship Program FY2019",
+    "author": "Hawaiʻi Department of Land and Natural Resources",
+    "year": 2019,
+    "description": "Forest stewardship projects and landowner assistance in fiscal year 2019.",
+    "locations": [
+      "Hawaiʻi"
+    ],
+    "type": "Report",
+    "topics": [
+      "Forestry",
+      "Agroforestry",
+      "Native trees",
+      "Conservation",
+      "Watersheds"
+    ],
+    "image": "21.webp",
+    "pdf": "121.pdf",
+    "pages": 20,
+    "source": "https://files.hawaii.gov/dlnr/reports-to-the-legislature/2020/FW20-Forest-Stewardship-Rpt-FY19.pdf"
+  },
+  {
+    "id": 122,
+    "title": "Forest Stewardship Program FY2021",
+    "author": "Hawaiʻi Department of Land and Natural Resources",
+    "year": 2021,
+    "description": "Program results and forest management work on private lands in fiscal year 2021.",
+    "locations": [
+      "Hawaiʻi"
+    ],
+    "type": "Report",
+    "topics": [
+      "Forestry",
+      "Agroforestry",
+      "Native trees",
+      "Conservation",
+      "Watersheds"
+    ],
+    "image": "22.webp",
+    "pdf": "122.pdf",
+    "pages": 15,
+    "source": "https://files.hawaii.gov/dlnr/reports-to-the-legislature/2022/FW22-Forest-Stewardship-Rpt-FY21.pdf"
+  },
+  {
+    "id": 123,
+    "title": "Hawaiian Breadfruit - Ethnobotany Human Ecology and Agronomy",
+    "author": "Brien A. Meilleur, Noa Kekuewa Lincoln and colleagues",
+    "year": 0,
+    "description": "The history, cultivation, cultural uses and nutritional value of breadfruit in Hawaiʻi.",
+    "locations": [
+      "Hawaiʻi"
+    ],
+    "type": "Report",
+    "topics": [
+      "Agroforestry"
+    ],
+    "image": "25.webp",
+    "pdf": "123.pdf",
+    "pages": 110,
+    "source": "https://www.ctahr.hawaii.edu/oc/freepubs/pdf/Hawaiian%20Breadfruit.pdf"
+  },
+  {
+    "id": 124,
+    "title": "Kaulunani Community Forestry Grants Webinar April 2020",
+    "author": "Kaulunani Urban and Community Forestry Program",
+    "year": 2020,
+    "description": "April 2020 presentation on community forestry grant opportunities and applications.",
+    "locations": [
+      "Hawaiʻi"
+    ],
+    "type": "Presentation",
+    "topics": [
+      "Urban forestry"
+    ],
+    "image": "27.webp",
+    "pdf": "124.pdf",
+    "pages": 31,
+    "source": "https://dlnr.hawaii.gov/forestry/files/2020/04/Kaulunani-Grant-Program-Webinar-April-2020.pdf"
+  },
+  {
+    "id": 125,
+    "title": "Kaulunani Urban Forestry Webinar January 2021",
+    "author": "Kaulunani Urban and Community Forestry Program",
+    "year": 2021,
+    "description": "January 2021 presentation on urban and community forestry funding.",
+    "locations": [
+      "Hawaiʻi"
+    ],
+    "type": "Presentation",
+    "topics": [
+      "Urban forestry"
+    ],
+    "image": "28.webp",
+    "pdf": "125.pdf",
+    "pages": 27,
+    "source": "https://dlnr.hawaii.gov/forestry/files/2021/01/Kaulunani-AD-Grant-Program-Webinar-January-2021.pdf"
+  },
+  {
+    "id": 126,
+    "title": "Kaulunani Urban and Community Forestry Grant Guidelines",
+    "author": "Kaulunani Urban and Community Forestry Program",
+    "year": 0,
+    "description": "Presentation on the community grant program and project guidelines.",
+    "locations": [
+      "Hawaiʻi"
+    ],
+    "type": "Guide",
+    "topics": [
+      "Urban forestry"
+    ],
+    "image": "1.webp",
+    "pdf": "126.pdf",
+    "pages": 21,
+    "source": "https://dlnr.hawaii.gov/forestry/files/2021/06/Kaulunani-Grant-Guidelines1.pdf"
+  },
+  {
+    "id": 127,
+    "title": "Landscape Guidelines - Pruning",
+    "author": "Hawaiʻi Department of Transportation",
+    "year": 0,
+    "description": "Pruning objectives, appropriate cuts and standards for landscape maintenance.",
+    "locations": [
+      "Hawaiʻi"
+    ],
+    "type": "Guide",
+    "topics": [
+      "Urban forestry"
+    ],
+    "image": "2.webp",
+    "pdf": "https://hidot.hawaii.gov/highways/files/2013/02/Landscape-ch6_PRUNING.pdf",
+    "pages": 44,
+    "source": "https://hidot.hawaii.gov/highways/files/2013/02/Landscape-ch6_PRUNING.pdf"
+  },
+  {
+    "id": 128,
+    "title": "Statewide Assessment of Forest Conditions 2010 - Appendices",
+    "author": "Hawaiʻi Department of Land and Natural Resources",
+    "year": 2010,
+    "description": "Supporting data and background for the statewide assessment of forest conditions and trends.",
+    "locations": [
+      "Hawaiʻi"
+    ],
+    "type": "Report",
+    "topics": [
+      "Forestry",
+      "Urban forestry",
+      "Native trees",
+      "Conservation",
+      "Invasive species",
+      "Watersheds"
+    ],
+    "image": "3.webp",
+    "pdf": "https://dlnr.hawaii.gov/forestry/files/2013/09/SWARS-All-Appendices.pdf",
+    "pages": 359,
+    "source": "https://dlnr.hawaii.gov/forestry/files/2013/09/SWARS-All-Appendices.pdf"
+  },
+  {
+    "id": 129,
+    "title": "Toward Sustainable Agriculture - A Guide for Hawaiʻi Farmers",
+    "author": "Jody Smith and Samir A. El-Swaify, editors",
+    "year": 2006,
+    "description": "Farm planning and conservation practices, including agroforestry systems in Hawaiʻi.",
+    "locations": [
+      "Hawaiʻi"
+    ],
+    "type": "Guide",
+    "topics": [
+      "Agroforestry",
+      "Conservation",
+      "Invasive species"
+    ],
+    "image": "8.webp",
+    "pdf": "129.pdf",
+    "pages": 71,
+    "source": "https://www.ctahr.hawaii.edu/oc/freepubs/pdf/TSA_guide.pdf"
+  },
+  {
+    "id": 130,
+    "title": "Tropical Community Tree Guide - Benefits Costs and Strategic Planting",
+    "author": "Kelaine E. Vargas and colleagues, USDA Forest Service",
+    "year": 2008,
+    "description": "Compare the costs and benefits of tropical street trees and select planting locations.",
+    "locations": [
+      "Hawaiʻi"
+    ],
+    "type": "Guide",
+    "topics": [
+      "Urban forestry"
+    ],
+    "image": "10.webp",
+    "pdf": "https://www.fs.usda.gov/psw/topics/urban_forestry/products/2/psw_cufr753_psw_gtr216.pdf",
+    "pages": 120,
+    "source": "https://www.fs.usda.gov/psw/topics/urban_forestry/products/2/psw_cufr753_psw_gtr216.pdf"
+  },
+  {
+    "id": 131,
+    "title": "Urban Trees of Hawaiʻi - Identification Guide",
+    "author": "Kaulunani Urban and Community Forestry Program",
+    "year": 0,
+    "description": "A visual reference for recognizing common urban trees in Hawaiʻi.",
+    "locations": [
+      "Hawaiʻi"
+    ],
+    "type": "Guide",
+    "topics": [
+      "Urban forestry",
+      "Native trees",
+      "Invasive species"
+    ],
+    "image": "17.webp",
+    "pdf": "131.pdf",
+    "pages": 12,
+    "source": "https://dlnr.hawaii.gov/forestry/files/2021/02/Citizen-Forester-Tree-Speices-ID-Guide-_HI-.pdf"
+  },
+  {
+    "id": 132,
+    "title": "Urban Trees of Hawaiʻi - Identification and Assessment Guide",
+    "author": "Kaulunani Urban and Community Forestry Program",
+    "year": 0,
+    "description": "Field guide to identifying and assessing urban trees for community inventories.",
+    "locations": [
+      "Hawaiʻi"
+    ],
+    "type": "Guide",
+    "topics": [
+      "Urban forestry",
+      "Native trees",
+      "Invasive species"
+    ],
+    "image": "18.webp",
+    "pdf": "https://static1.squarespace.com/static/623a81cd04b1c021c00882ef/t/628bed5925736b297b597f46/1653337445336/Citizen%2BForester%2BTree%2BSpeices%2BID%2BGuide%2B_HI%2B%2B%283%29-compressed%2B%281%29.pdf",
+    "pages": 13,
+    "source": "https://static1.squarespace.com/static/623a81cd04b1c021c00882ef/t/628bed5925736b297b597f46/1653337445336/Citizen%2BForester%2BTree%2BSpeices%2BID%2BGuide%2B_HI%2B%2B%283%29-compressed%2B%281%29.pdf"
+  },
+  {
+    "id": 133,
+    "title": "Windbreaks Green Manure and Cover Crops",
+    "author": "Wade W. McCall, University of Hawaiʻi",
+    "year": 0,
+    "description": "Plant choices for wind protection, green manure and erosion control.",
+    "locations": [
+      "Hawaiʻi"
+    ],
+    "type": "Fact sheet",
+    "topics": [
+      "Agroforestry",
+      "Conservation"
+    ],
+    "image": "19.webp",
+    "pdf": "133.pdf",
+    "pages": 4,
+    "source": "https://www.ctahr.hawaii.edu/oc/freepubs/pdf/GHGS-40.pdf"
+  },
+  {
+    "id": 12,
+    "title": "Marshall Islands Agriculture Sector Plan 2021–2031",
+    "author": "Republic of the Marshall Islands",
+    "year": 2021,
+    "description": "Agricultural production, food security and the role of tree crops in atoll communities.",
+    "locations": [
+      "Marshall Islands"
+    ],
+    "type": "Action plan",
+    "topics": [
+      "Agroforestry",
+      "Conservation"
+    ],
+    "image": "25.webp",
+    "pdf": "12.pdf",
+    "pages": 39,
+    "source": ""
+  },
+  {
+    "id": 135,
+    "title": "Forest Action Plan 2020-2030",
+    "author": "Marshall Islands Ministry of Natural Resources and Commerce",
+    "year": 2020,
+    "description": "Atoll forestry priorities for food production, community trees and coastal protection.",
+    "locations": [
+      "Marshall Islands"
+    ],
+    "type": "Action plan",
+    "topics": [
+      "Forestry",
+      "Urban forestry",
+      "Agroforestry",
+      "Native trees",
+      "Conservation",
+      "Invasive species"
+    ],
+    "image": "22.webp",
+    "pdf": "https://www.stateforesters.org/wp-content/uploads/2021/09/Marshalls-RMI-FAP_Final_01-21-2021-fromLajikit-approved-by-WO.pdf",
+    "pages": 163,
+    "source": "https://www.stateforesters.org/wp-content/uploads/2021/09/Marshalls-RMI-FAP_Final_01-21-2021-fromLajikit-approved-by-WO.pdf"
+  },
+  {
+    "id": 136,
+    "title": "CNMI Forest Action Plan 2020-2030",
+    "author": "Commonwealth of the Northern Mariana Islands",
+    "year": 2020,
+    "description": "Forest health, watershed protection and community forestry priorities for the Northern Marianas.",
+    "locations": [
+      "Northern Mariana Islands"
+    ],
+    "type": "Action plan",
+    "topics": [
+      "Forestry",
+      "Urban forestry",
+      "Native trees",
+      "Conservation",
+      "Invasive species",
+      "Watersheds"
+    ],
+    "image": "25.webp",
+    "pdf": "136.pdf",
+    "pages": 44,
+    "source": "https://www.stateforesters.org/wp-content/uploads/2021/12/CNMI_FAP_2020-2030_Final.pdf"
+  },
+  {
+    "id": 137,
+    "title": "CNMI Forest Inventory and Analysis 2015",
+    "author": "USDA Forest Service",
+    "year": 2024,
+    "description": "Results from the 2015 forest inventory, including tree composition and forest health.",
+    "locations": [
+      "Northern Mariana Islands"
+    ],
+    "type": "Report",
+    "topics": [
+      "Forestry",
+      "Native trees",
+      "Invasive species"
+    ],
+    "image": "27.webp",
+    "pdf": "https://www.fs.usda.gov/pnw/pubs/pnw_gtr1028.pdf",
+    "pages": 46,
+    "source": "https://www.fs.usda.gov/pnw/pubs/pnw_gtr1028.pdf"
+  },
+  {
+    "id": 138,
+    "title": "CNMI Forest Resources 2004",
+    "author": "USDA Forest Service",
+    "year": 2011,
+    "description": "The 2004 forest inventory of Saipan, Tinian and Rota.",
+    "locations": [
+      "Northern Mariana Islands"
+    ],
+    "type": "Report",
+    "topics": [
+      "Forestry",
+      "Native trees",
+      "Invasive species"
+    ],
+    "image": "28.webp",
+    "pdf": "138.pdf",
+    "pages": 46,
+    "source": "https://www.fs.usda.gov/pnw/pubs/pnw_rb261.pdf"
+  },
+  {
+    "id": 140,
+    "title": "Palau Forest Action Plan 2021-2030",
+    "author": "Republic of Palau",
+    "year": 2021,
+    "description": "A national assessment and strategy covering conservation, agroforestry and watershed management.",
+    "locations": [
+      "Palau"
+    ],
+    "type": "Action plan",
+    "topics": [
+      "Forestry",
+      "Urban forestry",
+      "Agroforestry",
+      "Native trees",
+      "Conservation",
+      "Invasive species",
+      "Watersheds"
+    ],
+    "image": "2.webp",
+    "pdf": "https://www.stateforesters.org/wp-content/uploads/2022/04/Palau-FAP-submitted-Nov-29.pdf",
+    "pages": 174,
+    "source": "https://www.stateforesters.org/wp-content/uploads/2022/04/Palau-FAP-submitted-Nov-29.pdf"
+  },
+  {
+    "id": 141,
+    "title": "Palau Forest Resources 2003",
+    "author": "USDA Forest Service",
+    "year": 2007,
+    "description": "Palau’s 2003 forest inventory describes tree diversity, forest structure and land cover.",
+    "locations": [
+      "Palau"
+    ],
+    "type": "Report",
+    "topics": [
+      "Forestry",
+      "Native trees"
+    ],
+    "image": "3.webp",
+    "pdf": "141.pdf",
+    "pages": 58,
+    "source": "https://www.fs.usda.gov/pnw/pubs/pnw_rb252.pdf"
+  },
+  {
+    "id": 143,
+    "title": "Breadfruit - From Orchard to Table and Around the Globe",
+    "author": "Ian B. Cole, Breadfruit Institute",
+    "year": 0,
+    "description": "A presentation on breadfruit diversity, orchard management and food uses.",
+    "locations": [
+      "Pacific Islands (regional)"
+    ],
+    "type": "Presentation",
+    "topics": [
+      "Agroforestry"
+    ],
+    "image": "10.webp",
+    "pdf": "https://www.ctahr.hawaii.edu/uhmg/conference/downloads/2014Cole_Breadfruit.pdf",
+    "pages": 76,
+    "source": "https://www.ctahr.hawaii.edu/uhmg/conference/downloads/2014Cole_Breadfruit.pdf"
+  },
+  {
+    "id": 144,
+    "title": "Pacific Island Agroforestry - Artocarpus altilis - Breadfruit",
+    "author": "Species Profiles for Pacific Island Agroforestry",
+    "year": 2006,
+    "description": "A species profile covering propagation, growing conditions, traditional uses and agroforestry applications.",
+    "locations": [
+      "Pacific Islands (regional)"
+    ],
+    "type": "Fact sheet",
+    "topics": [
+      "Agroforestry"
+    ],
+    "image": "17.webp",
+    "pdf": "144.pdf",
+    "pages": 17,
+    "source": "https://raskisimani.com/wp-content/uploads/2013/01/a-altilis-breadfruit.pdf"
+  },
+  {
+    "id": 145,
+    "title": "Sustainable Agriculture and Agroforestry in Fiji and Vanuatu",
+    "author": "Steve Harrison and Md Saiful Karim, editors",
+    "year": 2016,
+    "description": "Research on integrating trees and crops to improve land use in Fiji and Vanuatu.",
+    "locations": [
+      "Fiji",
+      "Vanuatu"
+    ],
+    "type": "Report",
+    "topics": [
+      "Forestry",
+      "Agroforestry",
+      "Conservation",
+      "Watersheds"
+    ],
+    "image": "18.webp",
+    "pdf": "https://www.nab.vu/sites/default/files/documents/Promoting%20sustainable%20agriculture%20and%20agroforestry%20in%20Fiji%20and%20Vanuatu.pdf",
+    "pages": 204,
+    "source": "https://www.nab.vu/sites/default/files/documents/Promoting%20sustainable%20agriculture%20and%20agroforestry%20in%20Fiji%20and%20Vanuatu.pdf"
+  },
+  {
+    "id": 146,
+    "title": "Trees and Forests in Samoa Tonga Kiribati and Tuvalu 1996",
+    "author": "R. R. Thaman and W. A. Whistler",
+    "year": 1996,
+    "description": "A comparison of tree uses and conservation needs across four Pacific island nations.",
+    "locations": [
+      "Samoa",
+      "Tonga",
+      "Kiribati",
+      "Tuvalu"
+    ],
+    "type": "Report",
+    "topics": [
+      "Forestry",
+      "Agroforestry"
+    ],
+    "image": "19.webp",
+    "pdf": "146.pdf",
+    "pages": 16,
+    "source": "https://nuwao.org.nz/wp-content/uploads/2024/05/ThamanWhistler1996.pdf"
+  },
+  {
+    "id": 147,
+    "title": "Tropical Nursery Manual - Native and Traditional Plants",
+    "author": "USDA Forest Service",
+    "year": 2014,
+    "description": "Practical advice on nursery design, propagation and growing native and traditional plants.",
+    "locations": [
+      "Pacific Islands (regional)"
+    ],
+    "type": "Guide",
+    "topics": [
+      "Forestry",
+      "Agroforestry",
+      "Native trees",
+      "Conservation"
+    ],
+    "image": "21.webp",
+    "pdf": "https://www.fs.usda.gov/rm/pubs_series/wo/wo_ah732.pdf",
+    "pages": 378,
+    "source": "https://www.fs.usda.gov/rm/pubs_series/wo/wo_ah732.pdf"
+  },
+  {
+    "id": 13,
+    "title": "Samoa Policy Statement on Forestry",
+    "author": "Ministry of Natural Resources and Environment",
+    "year": 2007,
+    "description": "Policy objectives for the environmental, cultural and economic benefits of forests.",
+    "locations": [
+      "Samoa"
+    ],
+    "type": "Policy",
+    "topics": [
+      "Forestry",
+      "Agroforestry",
+      "Conservation"
+    ],
+    "image": "21.webp",
+    "pdf": "13.pdf",
+    "pages": 9,
+    "source": ""
+  },
+  {
+    "id": 14,
+    "title": "Solomon Islands National Biodiversity Strategic Action Plan 2016–2020",
+    "author": "Ministry of Environment, Climate Change, Disaster Management and Meteorology",
+    "year": 2016,
+    "description": "Biodiversity targets and actions for protecting terrestrial and marine ecosystems.",
+    "locations": [
+      "Solomon Islands"
+    ],
+    "type": "Action plan",
+    "topics": [
+      "Forestry",
+      "Native trees",
+      "Conservation",
+      "Invasive species"
+    ],
+    "image": "3.webp",
+    "pdf": "14.pdf",
+    "pages": 135,
+    "source": ""
+  }
+]
